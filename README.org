@@ -300,7 +300,7 @@ matters.
 :COPYING: t
 :END:
 
-Copyright (C) 2023-2026  Free Software Foundation, Inc.
+Copyright (C) 2023-2027  Free Software Foundation, Inc.
 
 #+begin_quote
 Permission is granted to copy, distribute and/or modify this document
